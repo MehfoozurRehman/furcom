@@ -2,8 +2,8 @@
   "name": "furcom",
   "type": "module",
   "scripts": {
-    "dev": "tsx watch index.ts",
-    "start": "tsx index.ts"
+    "dev": "node initiate && tsx watch index.ts",
+    "start": "node initiate && tsx index.ts"
   },
   "dependencies": {
     "@hono/node-server": "^1.13.7",
